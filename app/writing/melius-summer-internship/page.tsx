@@ -40,7 +40,7 @@ export default function MeliusSummerInternshipBlog() {
               <span className="text-stone-400">Melius Summer Internship</span>
             </header>
 
-            <h1 className="mt-2 text-[22px] md:text-[28px] font-medium text-white mb-2">
+            <h1 className="mt-2 text-[22px] md:text-[28px] font-bold text-white mb-2">
               My Summer Internship with Melius
             </h1>
             <p className="flex items-baseline justify-between gap-4 text-stone-500 text-sm mb-6">
