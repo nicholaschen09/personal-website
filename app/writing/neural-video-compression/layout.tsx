@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Optimizing Video Compression for Neural Networks | Nicholas Chen',
+  title: 'Optimizing Video Compression for Neural Networks',
   description:
     'A writeup on optimizing a dashcam video compression pipeline for comma.ai neural network evaluation.',
   openGraph: {

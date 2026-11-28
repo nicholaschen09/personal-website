@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'My Summer Internship with Melius | Nicholas Chen',
+  title: 'My Summer Internship with Melius',
   description:
     'A reflection on building agent context, skills, and the Playground during my engineering internship at Melius.',
   openGraph: {

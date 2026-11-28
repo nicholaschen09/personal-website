@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Why Ontology for Text-to-SQL? | Nicholas Chen',
+  title: 'Why Ontology for Text-to-SQL?',
   description: 'Why ontology is crucial for text-to-SQL systems',
   openGraph: {
     title: 'Why Ontology for Text-to-SQL?',

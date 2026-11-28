@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: '10 Lessons from Working at Startups | Nicholas Chen',
+  title: '10 Lessons from Working at Startups',
   description:
     'Notes on product judgment, customers, communication, culture, and engineering lessons from working at startups.',
   openGraph: {

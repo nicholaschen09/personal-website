@@ -1,3 +1,5 @@
+import createMDX from '@next/mdx';
+
 // Defensive shim: if `localStorage` is missing or broken (common in SSR),
 // provide a no-op implementation so accessors never crash server code.
 if (typeof globalThis !== 'undefined') {
@@ -25,6 +27,7 @@ try {
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  pageExtensions: ['js', 'jsx', 'ts', 'tsx', 'mdx'],
   eslint: {
     ignoreDuringBuilds: true,
   },
@@ -76,4 +79,4 @@ function mergeConfig(nextConfig, userConfig) {
   }
 }
 
-export default nextConfig;
+export default createMDX()(nextConfig);

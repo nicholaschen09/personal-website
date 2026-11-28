@@ -185,6 +185,15 @@ main.art-page .page-content-after-header {
   margin-top: 1rem;
 }
 
+.writing-post-content section > p {
+  margin-top: 1rem;
+}
+
+.writing-post-content section > p:first-child,
+.writing-post-content section > :is(h2, h3) + p {
+  margin-top: 0;
+}
+
 .listing-item-title {
   font-family: inherit;
   font-size: 0.875rem;
