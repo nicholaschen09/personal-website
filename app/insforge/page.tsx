@@ -33,7 +33,7 @@ export default function InsForgePage() {
 
         <section className="page-content-after-header space-y-8 text-xs leading-relaxed text-stone-300 md:text-sm">
           <div>
-            <h1 className="mb-2 text-[22px] font-bold text-white md:text-[28px]">InsForge</h1>
+            <h1 className="mb-2 text-[22px] font-medium text-white md:text-[28px]">InsForge</h1>
             <p className="mb-4 text-sm text-stone-500">
               <span className="block">Nicholas Chen · January 2026</span>
               <span className="project-meta-links">

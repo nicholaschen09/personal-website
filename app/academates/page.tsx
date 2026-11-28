@@ -29,7 +29,7 @@ export default function AcadematesPage() {
 
         <section className="page-content-after-header">
           <div className="mb-5">
-            <h1 className="text-[22px] font-bold text-white md:text-[28px]">Academates</h1>
+            <h1 className="text-[22px] font-medium text-white md:text-[28px]">Academates</h1>
             <p className="mt-1 text-sm text-stone-500">
               <span className="block">Nicholas Chen · June 2023</span>
               <span className="project-meta-links">
