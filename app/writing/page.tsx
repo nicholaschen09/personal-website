@@ -10,12 +10,6 @@ const writing = [
     description: 'Reflections on building agent context, skills, and the Playground at Melius',
   },
   {
-    href: '/writing/startup-lessons',
-    title: '10 Lessons from Working at Startups',
-    date: 'June 2026',
-    description: 'Notes on product judgment, customers, communication, culture, and engineering',
-  },
-  {
     href: '/writing/neural-video-compression',
     title: 'Optimizing Video Compression for Neural Networks',
     date: 'April 2026',

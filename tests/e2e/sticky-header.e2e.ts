@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 
 const routes = [
   ['/facial-recognition-neural-network', 'Facial Recognition'],
-  ['/writing/startup-lessons', 'Startup Lessons'],
+  ['/writing/melius-summer-internship', 'Melius Summer Internship'],
   ['/art', 'Art'],
   ['/projects', 'Projects'],
   ['/writing', 'Writing'],

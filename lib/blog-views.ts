@@ -3,7 +3,6 @@ import { neon } from '@neondatabase/serverless';
 // Keep existing counts under their original database keys after the URL change.
 const legacyBlogPaths = new Map([
   ['/writing/melius-summer-internship', '/blogs/melius-summer-internship'],
-  ['/writing/startup-lessons', '/blogs/startup-lessons'],
   ['/writing/neural-video-compression', '/blogs/neural-video-compression'],
   ['/writing/ontology-text-to-sql', '/blogs/ontology-text-to-sql'],
 ]);
@@ -13,7 +12,6 @@ export const blogPaths = new Set([
   ...legacyBlogPaths.keys(),
   // Accept requests from pages still open during deployment.
   '/blogs/melius-summer-internship',
-  '/blogs/startup-lessons',
   '/blogs/neural-video-compression',
   '/blogs/ontology-text-to-sql',
 ]);
