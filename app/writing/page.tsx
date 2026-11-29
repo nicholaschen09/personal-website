@@ -10,12 +10,6 @@ const writing = [
     description: 'Reflections on building agent context, skills, and the Playground at Melius',
   },
   {
-    href: '/writing/neural-video-compression',
-    title: 'Optimizing Video Compression for Neural Networks',
-    date: 'April 2026',
-    description: 'A comma.ai challenge writeup on compressing video for neural network perception',
-  },
-  {
     href: '/writing/ontology-text-to-sql',
     title: 'Why Ontology for Text-to-SQL?',
     date: 'November 2025',
