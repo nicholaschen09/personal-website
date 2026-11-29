@@ -7,6 +7,7 @@ import TableOfContents, { type TOCSection } from '@/components/TableOfContents';
 import PostContent from './content.mdx';
 
 const sections: TOCSection[] = [
+  { id: 'year-worth-remembering', title: 'A Year Worth Remembering' },
   { id: 'recruiting', title: 'Tech Recruiting During School' },
   { id: 'summer-in-new-york', title: 'Summer in New York City' },
   { id: 'second-year', title: 'The End of Second Year' },
