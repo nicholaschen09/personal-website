@@ -1,5 +1,12 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
+
+export const metadata = projectMetadata({
+  title: 'Facial Recognition',
+  description: 'A neural network project for experimenting with facial recognition in the browser.',
+  path: '/facial-recognition-neural-network',
+});
 
 const codeBlocks = {
   files: `dataset/train/nic
@@ -69,11 +76,11 @@ export default function FacialRecognitionNeuralNetworkPage() {
             Projects
           </Link>
           <span className="text-stone-500"> / </span>
-          <span className="text-stone-400">Facial Recognition NN</span>
+          <span className="text-stone-400">Facial Recognition</span>
         </header>
 
         <h1 className="page-content-after-header mb-3 text-[22px] font-medium text-white md:text-[28px]">
-          Facial Recognition NN
+          Facial Recognition
         </h1>
         <p className="mb-6 text-sm text-stone-500">
           <span className="block">Nicholas Chen · February 2026</span>

@@ -1,8 +1,8 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import ImageLightbox from '@/components/ImageLightbox';
 import Image from 'next/image';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 import {
   AgentProtocolSection,
   BenchmarkTaskSection,
@@ -14,11 +14,13 @@ import {
   WhyBenchmarkSection,
 } from '@/components/LLMBenchmarkingSections';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'LLM Benchmarking',
   description:
     'A benchmark comparing search providers on realistic multi-step software tasks completed by LLM agents.',
-};
+  path: '/llm-benchmarking',
+  image: '/llm-benchmarking/marb-results.png',
+});
 
 export default function LLMBenchmarkingPage() {
   return (

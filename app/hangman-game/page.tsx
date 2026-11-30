@@ -1,11 +1,12 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Hangman Game',
   description: 'A console-based Java version of the classic Hangman word game.',
-};
+  path: '/hangman-game',
+});
 
 export default function HangmanGamePage() {
   return (

@@ -1,12 +1,15 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import LazyLoopVideo from '@/components/LazyLoopVideo';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Window Balls',
   description: 'A browser game where bouncing balls move across multiple windows.',
-};
+  path: '/window-balls',
+  image: '/window-balls/window-balls-demo.jpg',
+  video: '/window-balls/window-balls-demo.mp4',
+});
 
 export default function WindowBallsPage() {
   return (

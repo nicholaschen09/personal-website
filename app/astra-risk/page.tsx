@@ -1,14 +1,16 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import ImageLightbox from '@/components/ImageLightbox';
 import Image from 'next/image';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Astra Risk',
   description:
     'A Hack the North 2026 human-reviewed commercial property underwriting demo that reviews broker submissions against sample appetite guidelines.',
-};
+  path: '/astra-risk',
+  image: '/astra-risk.png',
+});
 
 export default function AstraRiskPage() {
   return (

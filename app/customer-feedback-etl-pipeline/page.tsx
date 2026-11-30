@@ -1,11 +1,12 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: 'Customer Feedback ETL Pipeline',
+export const metadata = projectMetadata({
+  title: 'Feedback Pipeline',
   description: 'A Python ETL pipeline for collecting, processing, and analyzing customer feedback.',
-};
+  path: '/customer-feedback-etl-pipeline',
+});
 
 export default function CustomerFeedbackEtlPipelinePage() {
   return (
@@ -23,14 +24,12 @@ export default function CustomerFeedbackEtlPipelinePage() {
             Projects
           </Link>
           <span className="text-stone-500"> / </span>
-          <span className="text-stone-400">Customer Feedback ETL Pipeline</span>
+          <span className="text-stone-400">Feedback Pipeline</span>
         </header>
 
         <section className="page-content-after-header">
           <div className="mb-5">
-            <h1 className="text-[22px] font-medium text-white md:text-[28px]">
-              Customer Feedback ETL Pipeline
-            </h1>
+            <h1 className="text-[22px] font-medium text-white md:text-[28px]">Feedback Pipeline</h1>
             <p className="mt-1 text-sm text-stone-500">
               <span className="block">Nicholas Chen · April 2025</span>
               <span className="project-meta-links">

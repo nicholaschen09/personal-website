@@ -1,13 +1,16 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import LazyLoopVideo from '@/components/LazyLoopVideo';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Mini Data Platform',
   description:
     'A synthetic data platform with an Airflow pipeline, dbt models, DuckDB warehouse, dashboards, and a CLI analysis agent.',
-};
+  path: '/mini-data-platform',
+  image: '/mini-data-platform-demo.jpg',
+  video: '/mini-data-platform-demo.mp4',
+});
 
 export default function MiniDataPlatformPage() {
   return (

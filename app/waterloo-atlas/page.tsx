@@ -1,13 +1,15 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Image from 'next/image';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'UW Atlas',
   description:
     'An interactive University of Waterloo campus map with building information, ratings, hours, and status.',
-};
+  path: '/waterloo-atlas',
+  image: '/waterloo-atlas.png',
+});
 
 export default function WaterlooAtlasPage() {
   return (

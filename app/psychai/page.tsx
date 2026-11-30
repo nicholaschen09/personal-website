@@ -1,12 +1,15 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import LazyLoopVideo from '@/components/LazyLoopVideo';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'PsychAI',
   description: 'An AI chatbot designed to offer mental health support and resources.',
-};
+  path: '/psychai',
+  image: '/psychai/psychai-demo.jpg',
+  video: '/psychai/psychai-demo.mp4',
+});
 
 export default function PsychAIPage() {
   return (

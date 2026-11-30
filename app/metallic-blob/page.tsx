@@ -1,11 +1,12 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Metallic Blob',
   description: 'A visual experiment with a shiny shape that reacts to light and motion.',
-};
+  path: '/metallic-blob',
+});
 
 export default function MetallicBlobPage() {
   return (

@@ -1,13 +1,16 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import LazyLoopVideo from '@/components/LazyLoopVideo';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'React Grab',
   description:
     'A React Grab contribution that adds a copyable DevTools panel for selected elements.',
-};
+  path: '/react-grab',
+  image: '/react-grab-demo.jpg',
+  video: '/react-grab-demo.mp4',
+});
 
 export default function ReactGrabPage() {
   return (

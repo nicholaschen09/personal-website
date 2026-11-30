@@ -1,13 +1,15 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import ImageLightbox from '@/components/ImageLightbox';
 import Image from 'next/image';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Whiteboard',
   description: 'My best attempt at recreating a Figma clone in TypeScript.',
-};
+  path: '/whiteboard',
+  image: '/whiteboard.png',
+});
 
 export default function WhiteboardPage() {
   return (

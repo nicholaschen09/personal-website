@@ -1,12 +1,16 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
+import LazyLoopVideo from '@/components/LazyLoopVideo';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: 'Chrome Productivity Reminder',
+export const metadata = projectMetadata({
+  title: 'Focus Reminder',
   description:
     'A Chrome extension that tracks time on distracting websites and helps users refocus.',
-};
+  path: '/chrome-productivity-reminder',
+  image: '/chrome-productivity-reminder/demo.jpg',
+  video: '/chrome-productivity-reminder/demo.mp4',
+});
 
 export default function ChromeProductivityReminderPage() {
   return (
@@ -24,14 +28,12 @@ export default function ChromeProductivityReminderPage() {
             Projects
           </Link>
           <span className="text-stone-500"> / </span>
-          <span className="text-stone-400">Chrome Productivity Reminder</span>
+          <span className="text-stone-400">Focus Reminder</span>
         </header>
 
         <section className="page-content-after-header">
           <div className="mb-5">
-            <h1 className="text-[22px] font-medium text-white md:text-[28px]">
-              Chrome Productivity Reminder
-            </h1>
+            <h1 className="text-[22px] font-medium text-white md:text-[28px]">Focus Reminder</h1>
             <p className="mt-1 text-sm text-stone-500">
               <span className="block">Nicholas Chen · May 2025</span>
               <span className="project-meta-links">
@@ -52,6 +54,15 @@ export default function ChromeProductivityReminderPage() {
             YouTube, TikTok, or Instagram. It tracks time spent on those sites and lets you continue
             or head back to a productivity site.
           </p>
+
+          <LazyLoopVideo
+            src="/chrome-productivity-reminder/demo.mp4"
+            poster="/chrome-productivity-reminder/demo.jpg"
+            label="Focus Reminder extension demo"
+            width={960}
+            height={572}
+            className="mt-5 h-auto w-full rounded-md border border-stone-800 bg-black"
+          />
         </section>
 
         <Footer className="mt-8" />

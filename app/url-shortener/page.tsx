@@ -1,12 +1,13 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'URL Shortener',
   description:
     'A mobile-friendly URL shortener built with Go and Tailwind CSS, with copyable short links.',
-};
+  path: '/url-shortener',
+});
 
 export default function URLShortenerPage() {
   return (

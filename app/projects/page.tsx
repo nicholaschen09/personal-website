@@ -37,7 +37,7 @@ const projects = [
   },
   {
     href: '/facial-recognition-neural-network',
-    title: 'Facial Recognition NN',
+    title: 'Facial Recognition',
     date: 'February 2026',
     description: 'A neural network project for experimenting with facial recognition in the browser',
   },
@@ -99,7 +99,7 @@ const projects = [
   },
   {
     href: '/chrome-productivity-reminder',
-    title: 'Chrome Productivity Reminder',
+    title: 'Focus Reminder',
     date: 'May 2025',
     description:
       'A Chrome extension tracking time on sites and prompting users to refocus',
@@ -124,7 +124,7 @@ const projects = [
   },
   {
     href: '/customer-feedback-etl-pipeline',
-    title: 'Customer Feedback ETL Pipeline',
+    title: 'Feedback Pipeline',
     date: 'April 2025',
     description: 'A Python ETL pipeline that processes customer feedback data to generate insights',
   },

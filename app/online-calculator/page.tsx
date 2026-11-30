@@ -1,11 +1,12 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Online Calculator',
   description: 'A C++ calculator for trigonometric functions and basic area calculations.',
-};
+  path: '/online-calculator',
+});
 
 export default function OnlineCalculatorPage() {
   return (

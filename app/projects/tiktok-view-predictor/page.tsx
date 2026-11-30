@@ -1,5 +1,13 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
+
+export const metadata = projectMetadata({
+  title: 'TikTok View Predictor',
+  description: 'A machine learning project forecasting TikTok video views with a SARIMAX model.',
+  path: '/projects/tiktok-view-predictor',
+  image: '/tiktok-view-predictor/output7.png',
+});
 
 export default function TikTokViewPredictorPage() {
   return (

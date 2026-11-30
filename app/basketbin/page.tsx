@@ -1,12 +1,15 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import LazyLoopVideo from '@/components/LazyLoopVideo';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'BasketBin',
   description: 'A smart recycling game that rewards people for sorting waste correctly.',
-};
+  path: '/basketbin',
+  image: '/basketbin/basketbin-demo.jpg',
+  video: '/basketbin/basketbin-demo.mp4',
+});
 
 export default function BasketBinPage() {
   return (

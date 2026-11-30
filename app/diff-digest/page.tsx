@@ -1,12 +1,14 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Image from 'next/image';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Diff Digest',
   description: 'A web app that turns GitHub pull request diffs into dual-tone release notes.',
-};
+  path: '/diff-digest',
+  image: '/diff-digest-screenshot.png',
+});
 
 export default function DiffDigestPage() {
   return (

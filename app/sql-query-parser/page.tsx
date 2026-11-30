@@ -1,13 +1,15 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Image from 'next/image';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'SQL Query Parser',
   description:
     'A tool for parsing SQL and turning query structure into something easier to inspect.',
-};
+  path: '/sql-query-parser',
+  image: '/sql-query-parser-screenshot.png',
+});
 
 export default function SqlQueryParserPage() {
   return (

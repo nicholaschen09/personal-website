@@ -1,12 +1,15 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import LazyLoopVideo from '@/components/LazyLoopVideo';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Tunl',
   description: 'A lightweight CLI for sharing terminal sessions over WebSockets.',
-};
+  path: '/tunl',
+  image: '/tunl/tunl-demo.jpg',
+  video: '/tunl/tunl-demo.mp4',
+});
 
 export default function TunlPage() {
   return (

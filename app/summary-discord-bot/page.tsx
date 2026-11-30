@@ -1,12 +1,15 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import LazyLoopVideo from '@/components/LazyLoopVideo';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Summary Discord Bot',
   description: 'A Discord bot that tracks unread channel messages and summarizes them with Groq.',
-};
+  path: '/summary-discord-bot',
+  image: '/summary-discord-bot/summary-discord-bot-demo.jpg',
+  video: '/summary-discord-bot/summary-discord-bot-demo.mp4',
+});
 
 export default function SummaryDiscordBotPage() {
   return (

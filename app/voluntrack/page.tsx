@@ -1,13 +1,15 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
 import Image from 'next/image';
 import ImageLightbox from '@/components/ImageLightbox';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Voluntrack',
   description: 'A platform connecting volunteers with nonprofits and meaningful opportunities.',
-};
+  path: '/voluntrack',
+  image: '/voluntrack-app-design.png',
+});
 
 export default function VoluntrackPage() {
   return (

@@ -1,12 +1,15 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import LazyLoopVideo from '@/components/LazyLoopVideo';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Posture Checker Robot',
   description: 'A computer vision robot that detects poor posture and gives real-time feedback.',
-};
+  path: '/posture-checker-robot',
+  image: '/posture-checker-robot/posture-checker-demo.jpg',
+  video: '/posture-checker-robot/posture-checker-demo.mp4',
+});
 
 export default function PostureCheckerRobotPage() {
   return (

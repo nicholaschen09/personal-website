@@ -1,5 +1,12 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
+
+export const metadata = projectMetadata({
+  title: 'InsForge',
+  description: 'Open source contributions focused on SQL safety checks for InsForge.',
+  path: '/insforge',
+});
 
 const contributions = [
   {

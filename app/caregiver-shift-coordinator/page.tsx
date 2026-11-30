@@ -1,12 +1,13 @@
+import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
-import type { Metadata } from 'next';
 
-export const metadata: Metadata = {
+export const metadata = projectMetadata({
   title: 'Caregiver Shift Coordinator',
   description:
     'A Python microservice that fills open caregiver shifts through SMS and phone notifications, assigning the first qualified caregiver to accept.',
-};
+  path: '/caregiver-shift-coordinator',
+});
 
 export default function CaregiverShiftCoordinatorPage() {
   return (
