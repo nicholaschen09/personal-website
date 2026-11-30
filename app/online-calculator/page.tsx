@@ -1,11 +1,14 @@
 import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
+import ImageLightbox from '@/components/ImageLightbox';
+import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata = projectMetadata({
   title: 'Online Calculator',
   description: 'A C++ calculator for trigonometric functions and basic area calculations.',
   path: '/online-calculator',
+  image: '/online-calculator/cli.png',
 });
 
 export default function OnlineCalculatorPage() {
@@ -49,6 +52,19 @@ export default function OnlineCalculatorPage() {
             A C++ calculator that lets users choose a function, enter values, and calculate
             trigonometric functions or basic areas.
           </p>
+
+          <ImageLightbox>
+            <div className="mt-5 overflow-hidden rounded-md border border-stone-800">
+              <Image
+                src="/online-calculator/cli.png"
+                alt="OnlineCalculator terminal showing the trigonometry main menu"
+                width={1200}
+                height={630}
+                className="h-auto w-full"
+                priority
+              />
+            </div>
+          </ImageLightbox>
         </section>
 
         <Footer className="mt-8" />

@@ -55,9 +55,9 @@ export default function HangmanGamePage() {
           <Image
             src="/hangman-game/cover.png"
             alt="Hand-drawn Hangman title and stages of the game"
-            width={360}
-            height={360}
-            className="mx-auto mt-5 h-auto w-full max-w-[22.5rem] rounded-2xl"
+            width={682}
+            height={690}
+            className="mt-5 h-auto w-full"
             priority
           />
         </section>
