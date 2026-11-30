@@ -1,11 +1,14 @@
 import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
+import ImageLightbox from '@/components/ImageLightbox';
+import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata = projectMetadata({
   title: 'Feedback Pipeline',
   description: 'A Python ETL pipeline for collecting, processing, and analyzing customer feedback.',
   path: '/customer-feedback-etl-pipeline',
+  image: '/customer-feedback-etl-pipeline/pipeline.png',
 });
 
 export default function CustomerFeedbackEtlPipelinePage() {
@@ -49,6 +52,19 @@ export default function CustomerFeedbackEtlPipelinePage() {
             A Python ETL pipeline for aggregating customer feedback, cleaning and transforming the
             data, and generating insights to help improve customer satisfaction.
           </p>
+
+          <ImageLightbox>
+            <div className="mt-5 overflow-hidden rounded-md border border-stone-800">
+              <Image
+                src="/customer-feedback-etl-pipeline/pipeline.png"
+                alt="Feedback Pipeline table showing timestamps, users, and collected tweets"
+                width={836}
+                height={562}
+                className="h-auto w-full"
+                priority
+              />
+            </div>
+          </ImageLightbox>
         </section>
 
         <Footer className="mt-8" />
