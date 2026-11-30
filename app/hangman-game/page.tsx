@@ -1,11 +1,13 @@
 import { projectMetadata } from '@/lib/project-metadata';
 import Footer from '@/components/Footer';
+import Image from 'next/image';
 import Link from 'next/link';
 
 export const metadata = projectMetadata({
   title: 'Hangman Game',
   description: 'A console-based Java version of the classic Hangman word game.',
   path: '/hangman-game',
+  image: '/hangman-game/cover.png',
 });
 
 export default function HangmanGamePage() {
@@ -49,6 +51,15 @@ export default function HangmanGamePage() {
             A console-based Java game where players guess letters to reveal a hidden word before
             they run out of chances.
           </p>
+
+          <Image
+            src="/hangman-game/cover.png"
+            alt="Hand-drawn Hangman title and stages of the game"
+            width={360}
+            height={360}
+            className="mx-auto mt-5 h-auto w-full max-w-[22.5rem] rounded-2xl"
+            priority
+          />
         </section>
 
         <Footer className="mt-8" />
