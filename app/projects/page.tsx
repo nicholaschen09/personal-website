@@ -98,12 +98,6 @@ const projects = [
       'A Chrome extension tracking time on sites and prompting users to refocus',
   },
   {
-    href: '/url-shortener',
-    title: 'URL Shortener',
-    date: 'May 2025',
-    description: 'A mobile-friendly Go app for creating and sharing short links',
-  },
-  {
     href: '/summary-discord-bot',
     title: 'Summary Discord Bot',
     date: 'May 2025',
