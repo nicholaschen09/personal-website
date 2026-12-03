@@ -14,10 +14,30 @@
 - [My Summer Internship with Melius](https://nicholaschen.me/writing/melius-summer-internship): Reflections on building agent context, skills, and the Playground at Melius.
 - [Why Ontology for Text-to-SQL?](https://nicholaschen.me/writing/ontology-text-to-sql): Notes on ontologies, context, and natural-language data analysis.
 
-## Selected projects
+## Projects
 
+- [Window Balls](https://nicholaschen.me/window-balls): A browser game where glowing balls bounce across multiple windows.
+- [Astra Risk](https://nicholaschen.me/astra-risk): A human-reviewed commercial property underwriting demo built at Hack the North 2026.
+- [Metallic Blob](https://nicholaschen.me/metallic-blob): A visual experiment with a shiny shape that reacts to light and motion.
+- [Tunl](https://nicholaschen.me/tunl): A CLI for sharing terminal sessions over WebSockets.
+- [Schema Diff](https://nicholaschen.me/schema-diff): A visualizer for comparing database schemas and migration changes.
+- [Facial Recognition](https://nicholaschen.me/facial-recognition-neural-network): A browser-based neural network experiment for facial recognition.
+- [React Grab](https://nicholaschen.me/react-grab): A plugin that copies detailed DevTools information for selected elements.
+- [UW Atlas](https://nicholaschen.me/waterloo-atlas): An interactive University of Waterloo campus map.
+- [InsForge](https://nicholaschen.me/insforge): Open-source contributions focused on SQL safety checks.
 - [LLM Benchmarking](https://nicholaschen.me/llm-benchmarking): A comparison of search APIs on multi-step tasks for LLM agents.
 - [Mini Data Platform](https://nicholaschen.me/mini-data-platform): A synthetic data warehouse and analytics platform with an AI-powered CLI agent.
-- [UW Atlas](https://nicholaschen.me/waterloo-atlas): An interactive University of Waterloo campus map.
-- [Tunl](https://nicholaschen.me/tunl): A CLI for sharing terminal sessions over WebSockets.
-- [Window Balls](https://nicholaschen.me/window-balls): A browser game played across multiple windows.
+- [TikTok View Predictor](https://nicholaschen.me/projects/tiktok-view-predictor): A predictor for estimating TikTok video views from a few inputs.
+- [SQL Query Parser](https://nicholaschen.me/sql-query-parser): A tool for parsing SQL and inspecting query structure.
+- [Whiteboard](https://nicholaschen.me/whiteboard): A Figma-style whiteboard built in TypeScript.
+- [Focus Reminder](https://nicholaschen.me/chrome-productivity-reminder): A Chrome extension that tracks time on sites and prompts users to refocus.
+- [Summary Discord Bot](https://nicholaschen.me/summary-discord-bot): A bot that summarizes unread Discord channel messages using Groq.
+- [Diff Digest](https://nicholaschen.me/diff-digest): A web app that turns pull request diffs into release notes.
+- [Feedback Pipeline](https://nicholaschen.me/customer-feedback-etl-pipeline): A Python ETL pipeline that processes customer feedback for insights.
+- [Posture Checker Robot](https://nicholaschen.me/posture-checker-robot): A real-time posture checker built for UTRA Hacks.
+- [BasketBin](https://nicholaschen.me/basketbin): A recycling game that rewards correct waste sorting.
+- [Voluntrack](https://nicholaschen.me/voluntrack): A platform connecting volunteers with nonprofits.
+- [Academates](https://nicholaschen.me/academates): A project connecting high school students for academic support.
+- [Online Calculator](https://nicholaschen.me/online-calculator): A C++ calculator for trigonometric functions and basic area calculations.
+- [Hangman Game](https://nicholaschen.me/hangman-game): A console-based Java Hangman game.
+- [PsychAI](https://nicholaschen.me/psychai): A mental health support chatbot built for MagicHacks.
