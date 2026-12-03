@@ -1,0 +1,23 @@
+# Nicholas Chen
+
+> Personal website of Nicholas Chen, a Systems Design Engineering student at the University of Waterloo interested in product engineering. The site includes writing, software projects, and art.
+
+## Main pages
+
+- [Home](https://nicholaschen.me/): Introduction and background.
+- [Writing](https://nicholaschen.me/writing): Index of published articles.
+- [Projects](https://nicholaschen.me/projects): Index of software projects and experiments.
+- [Art](https://nicholaschen.me/art): Visual artwork.
+
+## Writing
+
+- [My Summer Internship with Melius](https://nicholaschen.me/writing/melius-summer-internship): Reflections on building agent context, skills, and the Playground at Melius.
+- [Why Ontology for Text-to-SQL?](https://nicholaschen.me/writing/ontology-text-to-sql): Notes on ontologies, context, and natural-language data analysis.
+
+## Selected projects
+
+- [LLM Benchmarking](https://nicholaschen.me/llm-benchmarking): A comparison of search APIs on multi-step tasks for LLM agents.
+- [Mini Data Platform](https://nicholaschen.me/mini-data-platform): A synthetic data warehouse and analytics platform with an AI-powered CLI agent.
+- [UW Atlas](https://nicholaschen.me/waterloo-atlas): An interactive University of Waterloo campus map.
+- [Tunl](https://nicholaschen.me/tunl): A CLI for sharing terminal sessions over WebSockets.
+- [Window Balls](https://nicholaschen.me/window-balls): A browser game played across multiple windows.
