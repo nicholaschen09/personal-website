@@ -29,15 +29,16 @@ export default function WebButtonsPage() {
             height={62}
             alt="Not a wrapper. POST api.openai.com."
             unoptimized
-            className="block h-auto w-[152px]"
+            className="block h-auto w-[calc((100%-1rem)/3)] md:w-[152px]"
             style={{ imageRendering: 'pixelated' }}
           />
           <Image
-            src="/badges/grok-blue.svg"
+            src="/badges/grok-blue.gif"
             width={176}
             height={62}
             alt="@grok is this true?"
-            className="block h-auto w-[152px]"
+            unoptimized
+            className="block h-auto w-[calc((100%-1rem)/3)] md:w-[152px]"
             style={{ imageRendering: 'pixelated' }}
           />
           <Image
@@ -45,7 +46,7 @@ export default function WebButtonsPage() {
             width={176}
             height={62}
             alt="北京 — Beijing"
-            className="block h-auto w-[152px]"
+            className="block h-auto w-[calc((100%-1rem)/3)] md:w-[152px]"
             style={{ imageRendering: 'pixelated' }}
           />
         </div>
