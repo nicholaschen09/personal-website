@@ -9,18 +9,21 @@ const badges = [
     src: '/badges/openai-wrapper-orange.gif',
     alt: 'Not a wrapper. POST api.openai.com.',
     filename: 'not-a-wrapper.gif',
+    date: '2026-12-03',
   },
   {
     name: '@grok Is This True?',
     src: '/badges/grok-blue-borderless.gif',
     alt: '@grok is this true?',
     filename: 'is-this-true.gif',
+    date: '2026-12-03',
   },
   {
     name: 'Beijing',
     src: '/badges/beijing.gif',
     alt: '北京 — Beijing',
     filename: 'beijing.gif',
+    date: '2026-12-04',
   },
 ] as const;
 
@@ -91,10 +94,18 @@ export default function BadgeGallery() {
               style={{ imageRendering: 'pixelated' }}
             />
             <div className="flex w-[min(80vw,352px)] max-w-full items-baseline justify-between gap-4">
-              <h2 id="badge-dialog-title" className="text-lg font-medium text-stone-100">
+              <h2
+                id="badge-dialog-title"
+                className="whitespace-nowrap text-sm font-medium text-stone-100 md:text-base"
+              >
                 {selected.name}
               </h2>
-              <span className="shrink-0 text-xs text-stone-400">88×31</span>
+              <time
+                dateTime={selected.date}
+                className="shrink-0 whitespace-nowrap text-sm font-medium text-stone-400 md:text-base"
+              >
+                {selected.date.replaceAll('-', '/')}
+              </time>
             </div>
           </div>
         )}
