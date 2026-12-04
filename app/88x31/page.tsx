@@ -1,7 +1,7 @@
 import { projectMetadata } from '@/lib/project-metadata';
 import Link from 'next/link';
-import Image from 'next/image';
 import Footer from '@/components/Footer';
+import BadgeGallery from './BadgeGallery';
 
 export const metadata = projectMetadata({
   title: '88×31 Buttons',
@@ -41,34 +41,7 @@ export default function WebButtonsPage() {
             brought back my passion for art from high school.
           </p>
 
-          <div role="group" aria-label="Web badges" className="mt-5 flex flex-wrap gap-2">
-            <Image
-              src="/badges/openai-wrapper-orange.gif"
-              width={176}
-              height={62}
-              alt="Not a wrapper. POST api.openai.com."
-              unoptimized
-              className="block h-auto w-[calc((100%-1rem)/3)] md:w-[152px]"
-              style={{ imageRendering: 'pixelated' }}
-            />
-            <Image
-              src="/badges/grok-blue-borderless.gif"
-              width={176}
-              height={62}
-              alt="@grok is this true?"
-              unoptimized
-              className="block h-auto w-[calc((100%-1rem)/3)] md:w-[152px]"
-              style={{ imageRendering: 'pixelated' }}
-            />
-            <Image
-              src="/badges/beijing.svg"
-              width={176}
-              height={62}
-              alt="北京 — Beijing"
-              className="block h-auto w-[calc((100%-1rem)/3)] md:w-[152px]"
-              style={{ imageRendering: 'pixelated' }}
-            />
-          </div>
+          <BadgeGallery />
         </section>
 
         <Footer className="mt-8" />
