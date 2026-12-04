@@ -16,6 +16,7 @@
 
 ## Projects
 
+- [88×31 Buttons](https://nicholaschen.me/88x31): A tiny collection of animated web buttons.
 - [Window Balls](https://nicholaschen.me/window-balls): A browser game where glowing balls bounce across multiple windows.
 - [Astra Risk](https://nicholaschen.me/astra-risk): A human-reviewed commercial property underwriting demo built at Hack the North 2026.
 - [Metallic Blob](https://nicholaschen.me/metallic-blob): A visual experiment with a shiny shape that reacts to light and motion.
