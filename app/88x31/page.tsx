@@ -5,7 +5,7 @@ import BadgeGallery from './BadgeGallery';
 
 export const metadata = projectMetadata({
   title: '88×31 Buttons',
-  description: 'A tiny collection of animated web buttons.',
+  description: 'A collection of animated web buttons.',
   path: '/88x31',
 });
 
@@ -35,7 +35,7 @@ export default function WebButtonsPage() {
           </div>
 
           <p className="text-xs font-normal leading-relaxed text-stone-300 md:text-sm">
-            This tiny collection of animated web buttons draws on the 88×31 badges people used to
+            This collection of animated web buttons draws on the 88×31 badges people used to
             express their hobbies, interests, and personality on personal websites. I&apos;ve been
             making them on the side as a small creative outlet, and working in this tiny format has
             brought back my passion for art from high school.

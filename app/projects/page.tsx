@@ -7,7 +7,7 @@ const projects = [
     href: '/88x31',
     title: '88×31 Buttons',
     date: 'December 2026',
-    description: 'A tiny collection of animated web buttons',
+    description: 'A collection of animated web buttons',
   },
   {
     href: '/window-balls',

@@ -25,6 +25,13 @@ const badges = [
     filename: 'beijing.gif',
     date: '2026-12-04',
   },
+  {
+    name: 'Fireworks AI',
+    src: '/badges/fireworks-ai.gif',
+    alt: 'Fireworks AI in a scrolling lava-colored pixel marquee',
+    filename: 'fireworks-ai.gif',
+    date: '2026-12-04',
+  },
 ] as const;
 
 export default function BadgeGallery() {
