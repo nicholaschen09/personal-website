@@ -32,6 +32,13 @@ const badges = [
     filename: 'fireworks-ai.gif',
     date: '2026-12-04',
   },
+  {
+    name: 'Merry Christmas',
+    src: '/badges/quiet-christmas-night.gif',
+    alt: 'Animated Merry Christmas scene with a decorated tree, snowy ground, and a lit cabin',
+    filename: 'quiet-christmas-night.gif',
+    date: '2026-12-04',
+  },
 ] as const;
 
 export default function BadgeGallery() {
