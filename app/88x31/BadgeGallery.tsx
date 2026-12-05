@@ -46,13 +46,6 @@ const badges = [
     filename: 'hello-world.gif',
     date: '2026-12-04',
   },
-  {
-    name: 'DVD Screensaver',
-    src: '/badges/dvd-screensaver.gif',
-    alt: 'Animated DVD screensaver logo on a black background',
-    filename: 'dvd-screensaver.gif',
-    date: '2026-12-05',
-  },
 ] as const;
 
 export default function BadgeGallery() {
