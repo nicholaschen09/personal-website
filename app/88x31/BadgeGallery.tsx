@@ -39,6 +39,13 @@ const badges = [
     filename: 'quiet-christmas-night.gif',
     date: '2026-12-04',
   },
+  {
+    name: 'Hello World',
+    src: '/badges/hello-world.gif',
+    alt: 'Animated Hello World text on a black pixel-art badge',
+    filename: 'hello-world.gif',
+    date: '2026-12-04',
+  },
 ] as const;
 
 export default function BadgeGallery() {
