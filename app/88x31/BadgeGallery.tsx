@@ -46,6 +46,13 @@ const badges = [
     filename: 'hello-world.gif',
     date: '2026-12-04',
   },
+  {
+    name: 'Cat',
+    src: '/badges/cat.gif',
+    alt: 'Animated cat faces framed by bright pink circles',
+    filename: 'cat.gif',
+    date: '2026-12-06',
+  },
 ] as const;
 
 export default function BadgeGallery() {
