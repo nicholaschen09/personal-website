@@ -73,7 +73,7 @@ export default function Home() {
             <TextLink href="https://textql.com/" external>
               TextQL
             </TextLink>
-            , built internal tools at{' '}
+            , built internal web applications at{' '}
             <TextLink href="https://www.ownr.co/" external>
               Ownr
             </TextLink>
