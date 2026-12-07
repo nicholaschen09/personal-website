@@ -4,6 +4,12 @@ import ListingItemTitle from '@/components/ListingItemTitle';
 
 const writing = [
   {
+    href: '/writing/2026-retrospective',
+    title: 'A Retrospective on My Year in 2026',
+    date: 'December 2026',
+    description: 'A reflection on school, recruiting, work, and life in 2026',
+  },
+  {
     href: '/writing/melius-summer-internship',
     title: 'My Summer Internship with Melius',
     date: 'August 2026',
