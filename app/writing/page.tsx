@@ -13,13 +13,13 @@ const writing = [
     href: '/writing/melius-summer-internship',
     title: 'My Summer Internship with Melius',
     date: 'August 2026',
-    description: 'Reflections on building agent context, skills, and the Playground at Melius',
+    description: 'Building agent context, skills, and the Playground at Melius',
   },
   {
     href: '/writing/ontology-text-to-sql',
     title: 'Why Ontology for Text-to-SQL?',
     date: 'November 2025',
-    description: 'Notes on ontologies, context, and making natural language work better with data',
+    description: 'Ontologies, context, and making natural language work better with data',
   },
 ];
 
