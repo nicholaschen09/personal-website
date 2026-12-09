@@ -36,9 +36,8 @@ export default function WebButtonsPage() {
 
           <p className="text-xs font-normal leading-relaxed text-stone-300 md:text-sm">
             This collection of animated web buttons draws on the 88×31 badges people used to
-            express their hobbies, interests, and personality on personal websites. I&apos;ve been
-            making them on the side as a small creative outlet, and working in this tiny format has
-            brought back my passion for art from high school.
+            express their hobbies, interests, and personality on personal websites. Making them has
+            brought back my high school love of art.
           </p>
 
           <BadgeGallery />
