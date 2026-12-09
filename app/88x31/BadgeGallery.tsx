@@ -53,6 +53,13 @@ const badges = [
     filename: 'cat.gif',
     date: '2026-12-06',
   },
+  {
+    name: 'Pi',
+    src: '/badges/pi.gif',
+    alt: 'Digits of pi appearing on a purple background',
+    filename: 'pi.gif',
+    date: '2026-12-08',
+  },
 ] as const;
 
 export default function BadgeGallery() {
