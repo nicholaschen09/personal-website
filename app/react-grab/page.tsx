@@ -81,6 +81,15 @@ export default function ReactGrabPage() {
             height={360}
             className="mt-5 w-full rounded-md border border-stone-800 bg-black"
           />
+
+          <a
+            href="https://x.com/nicholaschen__/status/2025244050979221592"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 inline-block text-xs italic text-stone-400 underline transition-colors hover:text-stone-100 md:text-sm"
+          >
+            View original X post
+          </a>
         </section>
 
         <Footer className="mt-8" />
