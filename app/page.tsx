@@ -83,6 +83,10 @@ export default function Home() {
             </TextLink>
             .
           </p>
+          <p className="font-normal">
+            Outside of work, I enjoy reading books, visiting art galleries, listening to bedroom
+            pop, and watching Apple keynotes and product launch events.
+          </p>
         </section>
 
         <Footer className="mt-8" />
