@@ -67,9 +67,9 @@ export default function DrawTheWordPage() {
             <div className="overflow-hidden rounded-md border border-stone-800">
               <Image
                 src="/draw-the-word.png"
-                alt="Draw the Word drawing page with the prompt 'happy'"
-                width={768}
-                height={949}
+                alt="A gallery of hand-drawn interpretations from Draw the Word"
+                width={1200}
+                height={630}
                 className="h-auto w-full"
               />
             </div>
