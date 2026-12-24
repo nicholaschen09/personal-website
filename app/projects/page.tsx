@@ -4,6 +4,12 @@ import Link from 'next/link';
 
 const projects = [
   {
+    href: '/draw-the-word',
+    title: 'Draw the Word',
+    date: 'December 2026',
+    description: 'A browser drawing game where you sketch prompts and browse a shared gallery',
+  },
+  {
     href: '/88x31',
     title: '88×31 Buttons',
     date: 'December 2026',
