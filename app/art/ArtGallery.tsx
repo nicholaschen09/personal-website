@@ -23,19 +23,14 @@ function ArtworkCaption({
   year?: string | null;
 }) {
   return (
-    <div className="!mt-2 flex items-baseline gap-1 text-xs text-stone-500">
-      <h2 id={id} className="shrink-0 text-xs text-stone-400">
-        {title}
-      </h2>
-      {details && (
-        <>
-          <span aria-hidden="true">–</span>
-          <p className="min-w-0 truncate" title={details}>
-            {details}
-          </p>
-        </>
-      )}
-      {year && <span className="ml-auto shrink-0 tabular-nums">{year}</span>}
+    <div className="!mt-2 text-xs text-stone-500">
+      <div className="flex items-baseline gap-2">
+        <h2 id={id} className="min-w-0 text-xs text-stone-400">
+          {title}
+        </h2>
+        {year && <span className="ml-auto shrink-0 tabular-nums">{year}</span>}
+      </div>
+      {details && <p className="mt-0.5">{details}</p>}
     </div>
   );
 }
