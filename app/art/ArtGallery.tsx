@@ -11,6 +11,35 @@ function artworkDetails(artwork: (typeof artworks)[number]) {
     .join(' · ');
 }
 
+function ArtworkCaption({
+  id,
+  title,
+  details,
+  year,
+}: {
+  id?: string;
+  title: string;
+  details?: string;
+  year?: string | null;
+}) {
+  return (
+    <div className="!mt-2 flex items-baseline gap-1 text-xs text-stone-500">
+      <h2 id={id} className="shrink-0 text-xs text-stone-400">
+        {title}
+      </h2>
+      {details && (
+        <>
+          <span aria-hidden="true">–</span>
+          <p className="min-w-0 truncate" title={details}>
+            {details}
+          </p>
+        </>
+      )}
+      {year && <span className="ml-auto shrink-0 tabular-nums">{year}</span>}
+    </div>
+  );
+}
+
 export default function ArtGallery() {
   const [selected, setSelected] = useState<(typeof artworks)[number] | null>(null);
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -30,7 +59,7 @@ export default function ArtGallery() {
 
   return (
     <>
-      <section aria-label="Artwork gallery" className="page-content-after-header space-y-3">
+      <section aria-label="Artwork gallery" className="page-content-after-header space-y-10">
         {artworks.map((artwork, index) => (
           <Fragment key={artwork.src}>
             <button
@@ -51,12 +80,11 @@ export default function ArtGallery() {
                 className="h-auto w-full transition-opacity hover:opacity-90"
               />
             </button>
-            <div className="mt-2 space-y-0.5">
-              <h2 className="text-sm text-stone-400">{artwork.title}</h2>
-              {(artwork.medium !== 'Not listed' || artwork.size !== 'Not listed') && (
-                <p className="text-xs text-stone-500">{artworkDetails(artwork)}</p>
-              )}
-            </div>
+            <ArtworkCaption
+              title={artwork.title}
+              details={artworkDetails(artwork)}
+              year={artwork.year}
+            />
             {artwork.src === '/art/art-32.webp' && (
               <div className="space-y-0.5">
                 <LazyLoopVideo
@@ -67,14 +95,16 @@ export default function ArtGallery() {
                   height={432}
                   className="w-full"
                 />
-                <h2 id="frustration-animation" className="!mt-2 text-sm text-stone-400">
-                  Frustration animation process
-                </h2>
-                <p className="text-xs text-stone-500">Blender</p>
+                <ArtworkCaption
+                  id="frustration-animation"
+                  title="Frustration animation process"
+                  details="Blender"
+                  year="2023"
+                />
               </div>
             )}
             {artwork.src === '/art/art-31.webp' && (
-              <div className="!mt-2 space-y-0.5">
+              <div className="space-y-0.5">
                 <LazyLoopVideo
                   src="/art/alienated-animation.mp4"
                   poster="/art/alienated-animation.jpg"
@@ -83,10 +113,12 @@ export default function ArtGallery() {
                   height={720}
                   className="w-full"
                 />
-                <h2 id="feeling-alienated-animation" className="!mt-2 text-sm text-stone-400">
-                  Feeling alienated animation
-                </h2>
-                <p className="text-xs text-stone-500">Blender</p>
+                <ArtworkCaption
+                  id="feeling-alienated-animation"
+                  title="Feeling alienated animation"
+                  details="Blender"
+                  year="2023"
+                />
               </div>
             )}
           </Fragment>
@@ -127,6 +159,7 @@ export default function ArtGallery() {
             <figcaption className="max-w-full text-center">
               <span id="artwork-dialog-title" className="block text-sm text-stone-100">
                 {selected.title}
+                {selected.year && <span className="text-stone-400"> · {selected.year}</span>}
               </span>
               {selectedDetails && (
                 <span className="mt-1 block text-xs text-stone-400">{selectedDetails}</span>
