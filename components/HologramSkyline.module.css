@@ -1,0 +1,106 @@
+/* Fills whatever height is left below the page content, so it never covers the text. */
+.hologram {
+  position: relative;
+  flex: 1 0 14rem;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.projection {
+  position: absolute;
+  inset: auto 0 0;
+  height: min(100%, max(18rem, 32vw));
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to top, #000 25%, rgb(0 0 0 / 0.55) 60%, transparent);
+  mask-image: linear-gradient(to top, #000 25%, rgb(0 0 0 / 0.55) 60%, transparent);
+  animation: flicker 7s linear infinite;
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  -webkit-mask: url('/home/skyline-hologram.webp') 72% 100% / cover no-repeat;
+  mask: url('/home/skyline-hologram.webp') 72% 100% / cover no-repeat;
+}
+
+.base {
+  background: linear-gradient(100deg, #67e8f9, #a5b4fc 35%, #f9a8d4 60%, #7dd3fc 85%);
+  opacity: 0.6;
+}
+
+/* Offset colour copies give the edges their chromatic split. */
+.ghostCyan {
+  background: #22d3ee;
+  opacity: 0.35;
+  transform: translateX(-4px);
+  animation: glitchLeft 7s steps(1) infinite;
+}
+
+.ghostPink {
+  background: #f472b6;
+  opacity: 0.35;
+  transform: translateX(4px);
+  animation: glitchRight 7s steps(1) infinite;
+}
+
+.scanlines {
+  position: absolute;
+  inset: -4px 0 0;
+  background: repeating-linear-gradient(to bottom, transparent 0 2px, rgb(26 26 26 / 0.6) 2px 4px);
+  animation: scan 0.8s linear infinite;
+}
+
+@keyframes scan {
+  to {
+    transform: translateY(4px);
+  }
+}
+
+@keyframes flicker {
+  0%,
+  46%,
+  50%,
+  100% {
+    opacity: 1;
+  }
+  48% {
+    opacity: 0.82;
+  }
+  75% {
+    opacity: 0.92;
+  }
+}
+
+@keyframes glitchLeft {
+  0%,
+  100% {
+    transform: translateX(-4px);
+  }
+  47% {
+    transform: translateX(-12px);
+  }
+  49% {
+    transform: translateX(-4px);
+  }
+}
+
+@keyframes glitchRight {
+  0%,
+  100% {
+    transform: translateX(4px);
+  }
+  47% {
+    transform: translateX(12px);
+  }
+  49% {
+    transform: translateX(4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projection,
+  .layer,
+  .scanlines {
+    animation: none;
+  }
+}
