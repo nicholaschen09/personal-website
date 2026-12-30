@@ -11,6 +11,7 @@ const sections: TOCSection[] = [
   { id: 'recruiting', title: 'Tech Recruiting During School' },
   { id: 'summer-in-new-york', title: 'Summer in New York City' },
   { id: 'second-year', title: 'The End of Second Year' },
+  { id: 'lessons', title: 'Lessons From 2026' },
   { id: 'next', title: 'What’s Next and Goals for 2027' },
 ];
 
