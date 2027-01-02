@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import Footer from '@/components/Footer';
-import HologramSkyline from '@/components/HologramSkyline';
 
 type TextLinkProps = {
   href: string;
@@ -35,8 +34,8 @@ const navItems = [
 
 export default function Home() {
   return (
-    <main className="homepage flex min-h-screen flex-col bg-[#1a1a1a] pt-10 text-stone-300 md:pt-12">
-      <div className="mx-auto box-content flex w-[calc(100%-3rem)] max-w-[30rem] flex-col px-6 md:w-[calc(100%-6rem)] md:px-12">
+    <main className="homepage min-h-screen bg-[#1a1a1a] px-6 py-10 text-stone-300 md:px-12 md:py-12">
+      <div className="mx-auto flex min-h-[calc(100vh-6rem)] w-full max-w-[30rem] flex-col">
         <header className="flex items-center justify-between gap-4 text-xs font-normal leading-none md:text-sm">
           <h1 className="text-xs font-normal leading-none tracking-normal text-stone-50 md:text-sm">
             Nicholas Chen
@@ -92,8 +91,6 @@ export default function Home() {
 
         <Footer className="mt-8" />
       </div>
-
-      <HologramSkyline />
     </main>
   );
 }
